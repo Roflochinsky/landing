@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-ivory: #F6F5F0;
+  --color-charcoal: #1C1C1C;
+  --color-lime: #D4F84A;
+  --color-purple: #7E40FF;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+.section-shell {
+  position: relative;
+  border-top: 1px solid rgba(28, 28, 28, 0.08);
+  border-bottom: 1px solid rgba(28, 28, 28, 0.08);
+}
+
+.section-shell-soft {
+  background:
+    radial-gradient(circle at top right, rgba(126, 64, 255, 0.08), transparent 36%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(246, 245, 240, 0.94));
+}
+
+.section-shell-warm {
+  background:
+    radial-gradient(circle at top left, rgba(212, 248, 74, 0.12), transparent 34%),
+    linear-gradient(180deg, rgba(239, 236, 226, 0.95), rgba(246, 245, 240, 0.92));
+}
+
+.marquee-viewport {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, black 5%, black 95%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, black 5%, black 95%, transparent 100%);
+}
+
+.marquee-track {
+  width: max-content;
+  will-change: transform;
+}
+
+.marquee-pill {
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+.float-card {
+  will-change: transform;
+}
+
+.service-panel-media,
+.service-switch-target {
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
